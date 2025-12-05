@@ -1,0 +1,10 @@
+*.md
+*.txt
+*.log
+*.aux
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
