@@ -178,7 +178,7 @@
     \displaysupervisor%
 
     \vspace{3cm}%
-    \Large{\today}%
+    \Large{\@date}%
   \end{center}%
   
   \vspace{3cm}%
