@@ -8,3 +8,9 @@
 *.blg
 *.bcf
 *.run.xml
+*.fdb_latexmk
+*.synctex.gz
+*.fls
+*.lof
+*.lot
+*.gz
