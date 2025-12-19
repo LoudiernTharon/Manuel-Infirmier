@@ -1,27 +1,35 @@
-\documentclass{utc-report/utc-report}
+\documentclass[a4paper,12pt]{report}
 
-% ========== PACKAGES ==========
+% ============================================================================
+% DOSSIER SOCIOLOGIQUE - SH10 - VERSION ÉPURÉE
+% Profession Infirmière : Entre vocation et désillusion
+% Utilise uniquement les packages LaTeX standard
+% ============================================================================
+
+% ========== PACKAGES ESSENTIELS ==========
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{float}
+
+% ========== PACKAGES POUR CONTENU ==========
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage[list=true]{subcaption}
+
+% ========== BIBLIOGRAPHIE ==========
 \usepackage[style=authoryear-comp, 
     maxcitenames=2, 
     mincitenames=1,
     dashed=false,
     backend=biber]{biblatex}
-
-% Packages pour les figures et tables
-\usepackage{graphicx}
-\usepackage{float}
-\usepackage{caption}
-\usepackage[list=true]{subcaption}
-\usepackage{tabularx}
-\usepackage{tcolorbox}
-\usepackage{booktabs}
-% ========== CONFIGURATION ==========
-\captionsetup[figure]{
-    labelfont=bf,
-    textfont=it,
-    justification=centering,
-    singlelinecheck=false
-}
 
 \DeclareCiteCommand{\cite}[\mkbibparens]
   {\usebibmacro{prenote}}
@@ -30,20 +38,66 @@
   {\multicitedelim}
   {\usebibmacro{postnote}}
 
-\addbibresource{references.bib}
+\addbibresource{annexes/references.bib}
 
-% Define custom environments
+% ========== CONFIGURATION CAPTIONS ==========
+\captionsetup[figure]{
+    labelfont=bf,
+    textfont=it,
+    justification=centering,
+    singlelinecheck=false
+}
+
+% ========== BOÎTES COLORÉES ==========
 \newtcolorbox{pratiquebox}[1][]{colback=blue!5!white, colframe=blue!75!black, title=#1, boxrule=1pt}
 \newtcolorbox{conceptbox}[1][]{colback=green!5!white, colframe=green!75!black, title=#1, boxrule=1pt}
 \newtcolorbox{alertebox}[1][]{colback=orange!5!white, colframe=orange!75!black, title=#1, boxrule=1pt}
+
+% ========== MÉTADONNÉES ==========
+\newcommand{\UV}[1]{\def\theUV{#1}}
+\newcommand{\subtitle}[1]{\def\thesubtitle{#1}}
+\newcommand{\supervisor}[1]{\def\thesupervisor{#1}}
 
 \UV{SH10}
 \title{Profession Infirmière}
 \subtitle{Entre vocation et désillusion : Analyse sociologique du travail infirmier et guide pratique pour les futurs soignants}
 \author{Loudiern THARON \\ Hérald NKOUNKOU \\ Alicia RANDRIANARIMANANA}
+\supervisor{Mme. Teke-Laurent Nicole}
 
-\supervisor{Mme.Teke-Laurent Nicole} % Décommenter si nécessaire
+% ========== EN-TÊTES/PIEDS ==========
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\theUV}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
 
+% ========== PAGE DE GARDE ==========
+\def\thetitle{Profession Infirmière}
+\def\theauthor{Loudiern THARON \\ Hérald NKOUNKOU \\ Alicia RANDRIANARIMANANA}
+
+\newcommand{\maketitlepage}{%
+  \thispagestyle{empty}%
+  \begin{center}
+    \vspace*{2cm}
+    
+    {\Large\textsc{Université de Technologie de Compiègne}}\\[0.5cm]
+    {\large Département Sciences Humaines}\\[2cm]
+    
+    \rule{\linewidth}{0.5mm}\\[0.5cm]
+    {\Huge\bfseries \theUV}\\[0.3cm]
+    {\LARGE\bfseries \thetitle}\\[0.3cm]
+    {\large\textit{\thesubtitle}}\\[0.3cm]
+    \rule{\linewidth}{0.5mm}\\[2cm]
+    
+    {\Large \theauthor}\\[1cm]
+    {\large Sous la direction de \thesupervisor}\\[3cm]
+    
+    {\large \today}
+  \end{center}
+  \pagebreak
+}
 
 \begin{document}
 
