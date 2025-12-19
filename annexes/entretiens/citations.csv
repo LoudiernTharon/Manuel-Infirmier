@@ -1,0 +1,81 @@
+id,entretien,ligne,texte,categorie,participant
+1,1,5,"Avant d'être infirmière, j'étais toujours dans les soins : j'ai travaillé comme aide-soignante",parcours,X.
+2,1,6,"j'ai décidé de faire la formation d'infirmière, pour pouvoir, à mon tour, soigner les autres",motivation,X.
+3,1,15,"Mon travail consiste à prendre soin des autres",mission,X.
+4,1,20,"sur le terrain on rencontre des difficultés. À l'école, on apprend la théorie, les bonnes pratiques d'hygiène, etc. Mais en pratique, il manque parfois du matériel",ecart_theorie_pratique,X.
+5,1,22,"pour les transferts, on devrait utiliser un lève-personne, mais si l'appareil est absent ou en panne, on doit faire le transfert à la main",manque_materiel,X.
+6,1,25,"le matériel soit défectueux (tensiomètres, etc.), ce qui nous fait perdre beaucoup de temps",materiel_defectueux,X.
+7,1,30,"surtout l'hiver. Pendant les fêtes, il y a souvent des épidémies de gastro, et en hiver des grippes ou la COVID",surcharge_saisonniere,X.
+8,1,32,"Cela entraîne une surcharge énorme de travail : isolement en chambre, repas à servir et débarrasser, plus d'organisation",organisation_surcharge,X.
+9,1,37,"La première, c'est le manque de personnel. Quand une aide-soignante ou une collègue infirmière est absente, on doit faire le travail de deux personnes",manque_personnel,X.
+10,1,39,"Au bout de plusieurs jours, ça devient épuisant",epuisement,X.
+11,1,41,"On finit par aller à l'essentiel : distribuer les médicaments, nourrir, changer les patients… Mais on n'a plus le temps de communiquer avec eux, d'écouter, d'échanger",manque_temps_relationnel,X.
+12,1,43,"on a l'impression de mal faire son travail, et ça crée un sentiment d'épuisement",sentiment_incompetence,X.
+13,1,52,"Si l'encadrement nous fait confiance, la relation est bonne. Mais si le cadre passe son temps à critiquer, les relations deviennent tendues",relations_hierarchie,X.
+14,1,65,"Je dirais la charge administrative. Une infirmière est formée pour soigner, pas pour faire de la paperasse",charge_administrative,X.
+15,1,67,"on passe beaucoup plus de temps sur les papiers (ordonnances, rendez-vous, transmissions, etc.) que dans les soins",temps_administration,X.
+16,1,69,"Idéalement, chaque service devrait avoir une secrétaire médicale, pour que les infirmières puissent se consacrer aux soins",solution_secretaire,X.
+17,2,8,"je vais régulièrement à l'école d'infirmiers pour donner des cours. Donc je sais aussi ce qu'ils attendent",formation_pedagogie,Y.
+18,2,12,"j'aime bien parler du métier",transmission_metier,Y.
+19,2,16,"ce n'est pas parce qu'on choisit une chose à 18 ans qu'on va le faire toute sa vie",reconversion,Y.
+20,2,20,"c'est une reconversion. Avant de travailler comme infirmière, j'ai travaillé dans la logistique",parcours_atypique,Y.
+21,2,24,"ce qu'on fait c'est passionnant, mais c'est pas pour autant qu'on doit tout accepter, le vivre comme une souffrance",metier_passion,Y.
+22,2,28,"Faites ce que vous avez envie de faire maintenant, si vous avez envie d'être infirmière maintenant, soyez infirmière, mais faites-le vraiment à fond et avec votre cœur",vocation,Y.
+23,2,36,"d'un point de vue intellectuel, c'est quand même pas la même stimulation intellectuelle d'être infirmier et d'être médecin",comparaison_medecin,Y.
+24,2,42,"l'image qu'on a du métier d'infirmière, c'est quelqu'un qui va faire des toilettes, qui va faire des piqûres, qui va être là pour récupérer quelqu'un qui vomit, qui crache",image_metier,Y.
+25,2,44,"on a vraiment l'image d'un métier où on est en contact avec ce qui est sale, ce qui est perçu comme sale dans notre société",metier_sale,Y.
+26,2,46,"ce n'est qu'une très infime partie de notre travail, je trouve. Et notre travail, il est beaucoup plus dans le relationnel et dans le technique",realite_metier,Y.
+27,2,56,"C'est trop dur. C'est trop dur et j'avais pas le niveau. Pour moi, médecine, sincèrement, c'est quelque chose qu'on peut faire quand on a une tête scientifique",choix_par_defaut,Y.
+28,2,72,"j'ai toujours dit à ma fille, fais ce que tu veux",transmission_generee,Y.
+29,2,76,"il y a un héritage culturel qui existe pour tout le monde",heritage_culturel,Y.
+30,2,80,"Je ne me sentais pas la légitimité sociale de le faire",legitimite_sociale,Y.
+31,2,84,"être infirmière, c'est répondre aux besoins du patient",definition_metier,Y.
+32,2,96,"les médecins savent très bien que s'il y a une situation donnée et que je sais ce qu'il faut faire, je vais les appeler mais je vais le faire quand même",autonomie,Y.
+33,2,100,"ils ont quand même besoin de s'appuyer sur notre analyse critique",expertise,Y.
+34,2,108,"il n'y a aucune question bête. Et la question bête, c'est celle que tu n'as pas posée parce que tu n'auras jamais la réponse",pedagogie,Y.
+35,2,116,"T'es pas là pour nous aider, t'es là pour apprendre",role_etudiant,Y.
+36,2,124,"C'est compliqué franchement, des fois c'est compliqué. C'est compliqué pour nous mais du coup c'est compliqué pour eux mais on ne peut pas faire autrement",encadrement_difficile,Y.
+37,2,128,"ma fiche de poste je la regarde jamais, quoi. Je ne sais même pas ce qu'elle dit",fiche_poste,Y.
+38,2,152,"l'inadéquation entre ce qu'on est capable de faire et ce qu'on attend en timing. C'est un peu la définition du stress",stress,Y.
+39,2,160,"les médecins, ils voient un lit vide égal, je peux remplir autant que je veux. S'il y a 5 lits vides, je remplis 5 lits, alors qu'en fait, ce n'est pas aussi simple que ça pour nous",perception_medecins,Y.
+40,2,172,"on a un agent administratif. En fait on a un agent administratif qui est un poste adapté",soutien_administratif,Y.
+41,2,196,"on est passé de ce système papier au système informatique. Et en fait, auparavant [...] on faisait en allant. On coche, on fait. Maintenant, on doit cliquer sur plein de pages différentes",informatique_complexe,Y.
+42,2,200,"l'informatique je trouve n'est pas adaptée à notre travail",outils_inadaptes,Y.
+43,2,208,"c'est à nous de nous adapter à l'informatique et pas l'informatique qui s'adapte à nos besoins",adaptation_contrainte,Y.
+44,2,232,"toute modification de notre environnement de travail, ça entraîne au début un besoin d'adaptation et une perte de temps",changements_frequents,Y.
+45,2,248,"on a tous tendance à arriver en avance pour préparer notre matériel [...] et on part tous en retard",heures_supplementaires,Y.
+46,2,252,"la rémunération, elle n'est pas du tout à la hauteur de ce qu'on fait. Mais carrément mais je trouve ça honteux",salaire,Y.
+47,2,256,"socialement, c'est quand même un manque de reconnaissance",reconnaissance_sociale,Y.
+48,2,260,"c'est l'étiquette métier-passion qui justifie le fait d'avoir des rémunérations",metier_passion_salaire,Y.
+49,2,264,"Il n'y a pas de sous-métier. Comme si infirmière, c'était un sous-métier en fait",sous_metier,Y.
+50,2,272,"il y a quand même ce rôle social de prendre soin des gens qui sont pour x raisons un moment dans leur vie en déficit en auto-soins qui est quand même très dévalorisé",devalorisation_soins,Y.
+51,2,284,"plus une infirmière a de patients à charge, plus le patient est en danger",ratio_patients,Y.
+52,2,288,"plus l'infirmière est instruite de X formations, plus ça contrebalance ce problème-là",formation_continue,Y.
+53,3,8,"je dépasse de 30 min à 1h. Ça dépend",heures_supplementaires,Z.
+54,3,12,"quand t'es infirmière, en gros, c'est tes horaires, mais tu ne vas pas forcément finir à ces heures-là",decalage_horaires,Z.
+55,3,20,"on a petites semaines et grandes semaines",alternance_semaines,Z.
+56,3,24,"pour la grande semaine, j'arrive plus du tout à vivre, je passe ma vie au travail",vie_travail,Z.
+57,3,28,"t'es suffisamment au travail, c'est ta deuxième maison",travail_maison,Z.
+58,3,32,"je travaille beaucoup en binôme avec les aides soignantes",collaboration_equipe,Z.
+59,3,36,"quand tu as des maladies [...] ils sont très rarement remplacés. Du coup, tu dois faire le travail de ta collègue aide soignante, en plus de ton travail d'infirmière",suppleance,Z.
+60,3,40,"Le plus difficile, c'est la charge de travail",charge_travail,Z.
+61,3,44,"on n'est pas assez reconnu pour ce qu'on fait aussi",reconnaissance,Z.
+62,3,48,"au niveau du salaire ouais, et au niveau de la direction aussi",salaire_direction,Z.
+63,3,52,"j'ai l'impression qu'eux, ils pensent qu'on se tourne les pouces alors que c'est pas du tout le cas",devalorisation,Z.
+64,3,56,"on va faire les choses par priorité",priorisation,Z.
+65,3,60,"tu dois écourter ta discussion parce que t'as cette personne qui t'attend",manque_temps_relationnel,Z.
+66,3,64,"il y a vraiment ressenti le manque d'infirmières",penurie,Z.
+67,3,68,"les heures supplémentaires ne sont pas forcément payées non plus",heures_non_payees,Z.
+68,3,72,"on part jamais plus tôt",recup_impossible,Z.
+69,3,76,"il y a énormément de glissements de tâches",glissement_taches,Z.
+70,3,80,"la cadre [...] c'est nous qui le faisons",taches_encadrement,Z.
+71,3,84,"mine de rien ça prend 10 minutes, et 10 minutes en tant qu'infirmière c'est beaucoup",temps_administratif,Z.
+72,3,88,"les médecins, ils sont là tous les 6 mois, ils changent tous les 6 mois",turnover_medecins,Z.
+73,3,92,"Ils se reposent énormément sur nous et nous demandent comment on peut traiter ça en général",dependance_medecins,Z.
+74,3,96,"il y a des erreurs de prescription, alors que ça peut être grave pour le patient",erreurs_prescription,Z.
+75,3,100,"on n'a pas envie d'attendre le médecin pendant 50 ans, on n'a pas que ça à faire",attente_medecins,Z.
+76,3,104,"on est amené à faire beaucoup de choses",elargissement_taches,Z.
+77,3,108,"même pour les conditions de travail, c'est du pire en pire, franchement, c'est du pire en pire",deterioration_conditions,Z.
+78,3,112,"L'hôpital, c'est devenu n'importe quoi, en fait",desorganisation,Z.
+79,3,116,"la semaine dernière quand je suis en semaine longue, je ne vois pas trop de famille, c'est complètement crevé",epuisement,Z.
+80,3,120,"salaire mensuel net approximatif ? C'est environ à 2 000. 2 000",salaire_net,Z.

@@ -1,16 +1,62 @@
-*.md
-*.txt
-*.log
+# ============================================================================
+# .gitignore pour projet LaTeX - Profession Infirmière
+# Dossier sociologique SH10 - UTC
+# ============================================================================
+
+# === FICHIERS TEMPORAIRES LATEX ===
 *.aux
+*.log
 *.out
 *.toc
+*.lof
+*.lot
 *.bbl
 *.blg
 *.bcf
 *.run.xml
+
+# === FICHIERS LATEXMK ===
 *.fdb_latexmk
-*.synctex.gz
 *.fls
-*.lof
-*.lot
-*.gz
+*.synctex.gz
+*.synctex
+
+# === FICHIERS BEAMER ===
+*.nav
+*.snm
+*.vrb
+
+# === DOSSIER BUILD (compilation) ===
+build/
+Build/
+
+# === FICHIERS DE TRAVAIL / PROMPTS ===
+prompts/
+
+# === FICHIERS TEMPORAIRES SYSTÈME ===
+*~
+*.backup
+.DS_Store
+Thumbs.db
+
+# === ÉDITEURS ET IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# === ARCHIVES (générées localement) ===
+*.zip
+dist/
+
+# === PDFs GÉNÉRÉS ===
+rapport.pdf
+annexes/entretiens/*.pdf
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+
+# Sources documentaires (fichiers volumineux)
+annexes/sources/*.pdf
